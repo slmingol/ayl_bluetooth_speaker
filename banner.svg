@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">AYL SoundFit Bluetooth speaker pairing guide</title>
+  <desc id="d">A speaker with sound waves and a blue and red pairing light.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243f"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a5c"/>
+      <stop offset="1" stop-color="#1a2540"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- speaker -->
+  <g transform="translate(120 60)">
+    <rect x="0" y="0" width="150" height="180" rx="28" fill="url(#body)" stroke="#3b4d78" stroke-width="3"/>
+    <circle cx="75" cy="72" r="42" fill="#0b1220" stroke="#4a5f90" stroke-width="3"/>
+    <circle cx="75" cy="72" r="24" fill="#16243f" stroke="#4a5f90" stroke-width="2"/>
+    <circle cx="75" cy="72" r="8" fill="#4a5f90"/>
+    <!-- pairing lights: blue and red -->
+    <circle cx="52" cy="146" r="9" fill="#2f81f7"/>
+    <circle cx="98" cy="146" r="9" fill="#f85149"/>
+  </g>
+
+  <!-- sound waves -->
+  <g fill="none" stroke="#2f81f7" stroke-linecap="round" stroke-width="8">
+    <path d="M310 132 q28 28 0 56" opacity="0.95"/>
+    <path d="M340 112 q48 48 0 96" opacity="0.65"/>
+    <path d="M370 92 q68 68 0 136" opacity="0.35"/>
+  </g>
+
+  <!-- text -->
+  <text x="470" y="140" fill="#ffffff" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700">AYL SoundFit</text>
+  <text x="472" y="190" fill="#9db4e0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30">Bluetooth speaker pairing guide</text>
+  <text x="472" y="236" fill="#6f86b5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">Hold  −  and  +  until the light flashes blue and red</text>
+</svg>

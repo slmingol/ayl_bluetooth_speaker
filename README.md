@@ -1,3 +1,5 @@
+![AYL SoundFit Bluetooth speaker pairing guide](banner.svg)
+
 # AYL SoundFit Bluetooth speaker: pairing
 
 Blinking blue light at power-on does **not** mean pairing mode. The speaker searches for its last paired device. To pair a new device, put the speaker in pairing mode by hand.
